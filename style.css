@@ -1,0 +1,164 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Malgun Gothic", sans-serif;
+    background: #f1f6fa;
+    color: #293b4a;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #8fc5e8, #4f91bd);
+    color: white;
+    text-align: center;
+    padding: 55px 20px 45px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0 0 8px;
+    letter-spacing: -1px;
+}
+
+header p {
+    margin: 0;
+    font-size: 16px;
+    opacity: 0.95;
+}
+
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 24px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(50, 90, 120, 0.08);
+}
+
+h2 {
+    color: #356d93;
+    font-size: 23px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #356d93;
+    font-size: 22px;
+}
+
+input[type="file"] {
+    display: block;
+    width: 100%;
+    margin-top: 22px;
+    padding: 18px;
+    border: 2px dashed #9fc5df;
+    border-radius: 12px;
+    background: #f6fbff;
+    cursor: pointer;
+}
+
+#preview-section {
+    text-align: center;
+}
+
+#image-preview {
+    display: block;
+    max-width: 100%;
+    max-height: 400px;
+    margin: 20px auto 0;
+    border-radius: 14px;
+    object-fit: contain;
+}
+
+#result {
+    border-top: 5px solid #78b4d9;
+}
+
+#result p {
+    margin: 10px 0;
+}
+
+#result strong {
+    color: #356d93;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 40px 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 22px;
+    }
+}
+
+/* 구름 분류 결과 영역 */
+#result {
+    border-top: 5px solid #78b4d9;
+    padding: 30px;
+}
+
+/* 구름 이름 */
+#result h3 {
+    font-size: 25px;
+    color: #356d93;
+    margin: 12px 0;
+}
+
+/* AI 분류 신뢰도 */
+#result p strong {
+    color: #356d93;
+}
+
+/* 결과 설명 카드 */
+#result .info-card {
+    background: #f3f8fc;
+    border: 1px solid #e1edf5;
+    border-radius: 13px;
+    padding: 18px 20px;
+    margin-top: 15px;
+}
+
+/* 카드 제목 */
+#result .info-card h4 {
+    color: #356d93;
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+/* 카드 설명 */
+#result .info-card p {
+    color: #526a7a;
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* 신뢰도 표시 영역 */
+#result .confidence {
+    display: inline-block;
+    background: #e7f2fa;
+    color: #356d93;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin: 5px 0 15px;
+}
